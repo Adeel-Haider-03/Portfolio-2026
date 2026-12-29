@@ -127,12 +127,12 @@ export const projects = [
     index: '04',
     name: 'ATS Resume Checker',
     tagline: 'Scores a CV against a job description the way an applicant tracking system would.',
-    body: 'Upload a résumé as a PDF, paste in the job description, and get a score out of 100 with the specific strengths and gaps behind it — keyword coverage, quantified achievements, project focus. Parsing runs in the browser at around 85% accuracy, and it has served 100+ users.',
+    body: 'Upload a résumé as a PDF, paste in the job description, and get a score out of 100 with the specific strengths and gaps behind it — keyword coverage, quantified achievements, project focus. The PDF is parsed in the browser.',
     stack: ['React', 'Google Generative AI', 'React PDF to Text', 'React Markdown'],
     highlights: [
       {
         k: 'Parsing',
-        v: 'PDF text extraction happens client-side at roughly 85% accuracy — no upload server, the file never leaves the browser.',
+        v: 'PDF text extraction happens client-side, so the file itself is never uploaded; only the extracted text is sent for analysis.',
       },
       {
         k: 'Analysis',
@@ -194,6 +194,20 @@ export const projects = [
 
 export const experience = [
   {
+    id: 'devlogix',
+    role: 'Software Engineering Intern',
+    org: 'DevLogix',
+    mode: 'Remote',
+    start: 'Aug 2026',
+    end: 'Oct 2026',
+    current: false,
+    points: [
+      "Built TypeScript endpoints for files and document requests in an accounting firm's client portal, limiting each file to its owner, assigned staff and admins.",
+      'Implemented JWT access and refresh token rotation, role-based access control and email-domain validation in Express and MongoDB.',
+      'Developed a careers API with resume uploads to Supabase Storage and email notifications, and co-developed a blog API.',
+    ],
+  },
+  {
     id: 'freelance',
     role: 'Freelance Web Developer',
     org: 'Self-employed',
@@ -253,7 +267,7 @@ export const stack = [
 export const education = {
   school: 'University of Engineering and Technology, Peshawar',
   degree: 'BS Computer Science',
-  cgpa: '3.77 / 4.0',
+  cgpa: '3.75 / 4.0',
   rank: 'Top 10%',
   start: 'Oct 2022',
   end: 'Aug 2026', // completed — shown as "Graduated" on the page
